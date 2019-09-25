@@ -8,12 +8,20 @@ RobinhoodClone, a Robinhood Clone, is a stock trading app that allows users to i
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (buy & sell tickers)
 ### 3. Tickers (10/04/2019, 2 days)
-* Logged in users can buy or sell assets based on ticker symbols
-* The total price is shown based on price * number of shares to be bought or sold
-### 4. Graph (10/06/2019, 2 days)
-
-### 5. Dashboard and Portfolio (10/07/2019, 1 day)
-* Users have a private dashboard consisting of their current holdings, watchlist and a graph showing overall gains and losses
+* Logged in users can view tickers' past performance via graphing
+* Logged in user can view information about the company (about section, price)
+### 4. Transactions (10/06/2019, 2 days)
+* Logged in users can buy new shares or sell existing assets
+* The total price is shown based on price * number of shares
+* The gain or loss and portfolio change is displayed prior to transaction form submission
+### 5. Dashboard with Portfolio and Watchlist (10/07/2019, 1 day)
+* Users have a private dashboard consisting of their current holdings, watchlist and a graph showing overall portfolio statistics
 ### 6. Search Tickers (10/08/2019, 1 day)
 * Users can search for tickers through text
 ### 7. Production README (10/09/2019, 0.5 days)
+### 8. BONUS FEATURE: Newsfeed 
+* Logged in users can view news associated with particular investments on their dashboard
+### 9. BONUS FEATURE: Top Movers within Dashboard
+* Logged in users can view top movers on their dashboard
+### 10. BONUS FEATURE: Analyst Ratings within Dashboard
+* Logged in users can view buy/hold/sell ratings
