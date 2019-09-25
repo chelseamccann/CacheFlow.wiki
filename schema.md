@@ -21,6 +21,7 @@
 | id          | integer   | not null, primary key     |
 | symbol      | string    | not null, indexed, unique |
 | name        | string    | not null, indexed, unique |
+| price       | float     | not null                  |
 | created_at  | datetime  | not null                  |
 | update_at   | datetime  | not null                  |
 
@@ -43,7 +44,6 @@
 | column name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | id           | integer   | not null, primary key          |
-| price        | float     | not null                       |
 | user_id      | integer   | not null, indexed, foreign key |
 | ticker_id    | integer   | not null, indexed, foreign key |
 | portfolio_id | integer   | not null, indexed, foreign key |
