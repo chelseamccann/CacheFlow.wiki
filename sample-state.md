@@ -47,18 +47,21 @@
     userTransactions: {
       10: {
         id: 10,
+        number_shares: 53,
         user_id: 12,
         ticker_id: 1,
         portfolio_id: 10,
       },
       9: {
         id: 9,
+        number_shares: 15,
         user_id: 12,
         ticker_id: 2,
         portfolio_id: 11,
       },
       8: {
         id: 8,
+        number_shares: 27,
         user_id: 5,
         ticker_id: 3,
         portfolio_id: 11,
