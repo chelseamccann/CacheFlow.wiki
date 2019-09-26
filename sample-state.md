@@ -1,5 +1,17 @@
 ```{
   entities: {
+    users: {
+      12: {
+        id: 12,
+        username: "chels",
+        email: "chels@appacademy.com",        
+      },
+      5: {
+        id: 5,
+        username: "jaxx",
+        email: "jaxx@goldens.com",  
+      }
+    },
     tickers: {
       1: {
         id: 1,
@@ -18,18 +30,6 @@
         symbol: "GOOG",
         name: "Alphabet",
         price: 1245.94,
-      }
-    },
-    users: {
-      12: {
-        id: 12,
-        username: "chels",
-        email: "chels@appacademy.com",        
-      },
-      5: {
-        id: 5,
-        username: "jaxx",
-        email: "jaxx@goldens.com",  
       }
     },
     userWatchList: {
