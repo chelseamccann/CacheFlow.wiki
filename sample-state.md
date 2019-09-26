@@ -89,6 +89,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
+    email: ["Please enter a valid email"],
     transactionForm: ["Not enough available buying power"],
     tickerSearchForm: ["That is not a valid ticker"],
   },
