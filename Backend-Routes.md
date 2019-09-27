@@ -12,3 +12,6 @@
 * DELETE /api/session - log out
 ### tickers
 * GET /api/tickers/:id - return ticker
+### transactions
+* GET /api/user/:user_id/transactions - shows all transactions made by the user
+* POST /api/user/:user_id/transactions - creates transactions under the users history
