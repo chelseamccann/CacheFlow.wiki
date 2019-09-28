@@ -1,5 +1,5 @@
 Frontend Routes
-```
+
 * Root
 * * App
 * * * NavBar
@@ -22,4 +22,3 @@ Frontend Routes
 * *  company information
 * /history
 * *  transactions
-```
