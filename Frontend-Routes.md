@@ -1,6 +1,6 @@
 Frontend Routes
 ``
-<ul>
+<ul style="list-style-type:circle;">
 Root
 <li>App</li>
 <li>NavBar</li>
