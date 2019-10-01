@@ -3,8 +3,8 @@
     users: {
       12: {
         id: 12,
-        username: "JamieDimon",
-        email: "JamieDimon@JPM.com",        
+        username: "NicoleLapin",
+        email: "NicoleLapin@RB.com",        
       },
       5: {
         id: 5,
