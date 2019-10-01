@@ -13,7 +13,7 @@ CacheFlow, a Robinhood Clone, is a trading app that allows users to invest in th
 ### 4. Transactions (10/06/2019, 1.5 days)
 * Logged in users can buy new shares or sell shares currently held in their portfolio
 * The total equity is shown based on price * number of shares is displayed prior to transaction submission
-### 5. Dashboard with Portfolio and Watchlist (10/07/2019, 1.5 day)
+### 5. Dashboard with Portfolio and Watchlist (10/07/2019, 1.5 days)
 * Users have a private dashboard consisting of their current list of holdings, watchlist and a graph showing overall portfolio statistics (gain or loss, portfolio change)
 ### 6. Search Assets by Ticker (10/08/2019, 1 day)
 * Users can search for tickers through text
