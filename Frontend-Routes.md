@@ -6,7 +6,36 @@ Root
 <li>NavBar</li>
 <li>(main component)</li>
 <li>Footer</li>
+</ul>
+
+<ul>/
+<li>Splash</li>
+</ul>
    
+<ul>/login
+<li>SessionForm</li>
+</ul>
+
+<ul>/signup
+<li>SessionForm</li>
+</ul>
+
+<ul>/homepage
+<li>overall graph of portfolio performance</li>
+<li>list of positions held in portfolio</li>
+<li>tickers saved to watchlist</li>
+</ul>
+
+<ul>
+/ticker
+<li>graph showing performance history</li>   
+<li>transaction form</li>
+<li>company information</li>
+</ul>
+
+<ul>
+/history
+<li>transactions</li>
 </ul>
 ``
 * Root
