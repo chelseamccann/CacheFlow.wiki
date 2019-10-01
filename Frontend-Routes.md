@@ -1,24 +1,29 @@
 Frontend Routes
 
 * Root
- * * *App
- * * * NavBar
- * * * (main component)
- * * * Footer
+   App
+   NavBar
+   (main component)
+   Footer
 
 * /
-* *  Splash
+   Splash
+
 * /login
-* *  SessionForm
+   SessionForm
+
 * /signup
-* *  SessionForm
+   SessionForm
+
 * /homepage
-* *  overall graph of portfolio performance
-* *  list of positions held in portfolio
-* *  tickers saved to watchlist
+   overall graph of portfolio performance
+   list of positions held in portfolio
+   tickers saved to watchlist
+
 * /ticker
-* *  graph showing performance history
-* *  transaction form
-* *  company information
+   graph showing performance history
+   transaction form
+   company information
+
 * /history
-* *  transactions
+   transactions
