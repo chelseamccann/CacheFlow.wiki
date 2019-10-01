@@ -8,8 +8,8 @@
       },
       5: {
         id: 5,
-        username: "jaxx",
-        email: "jaxx@goldens.com",  
+        username: "JordanBelfort",
+        email: "JordanBelfort@WolfOfWallStreet.com",  
       }
     },
     tickers: {
