@@ -1,10 +1,10 @@
 Frontend Routes
 
 * Root
-   App
-   NavBar
-   (main component)
-   Footer
+   -App
+   -NavBar
+   -(main component)
+   -Footer
 
 * /
    Splash
