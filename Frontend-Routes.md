@@ -1,10 +1,19 @@
 Frontend Routes
-
+```
+<ul>
+Root
+<li>App</li>
+<li>NavBar</li>
+<li>(main component)</li>
+<li>Footer</li>
+   
+</ul>
+```
 * Root
-   -App
-   -NavBar
-   -(main component)
-   -Footer
+   App
+   NavBar
+   (main component)
+   Footer
 
 * /
    Splash
