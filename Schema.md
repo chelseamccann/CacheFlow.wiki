@@ -21,11 +21,10 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | symbol      | string    | not null, indexed, unique |
-| name        | string    | not null, indexed, unique |
-| price       | float     | not null                  |
 | created_at  | datetime  | not null                  |
 | update_at   | datetime  | not null                  |
 
+(check that name can be pulled via API)
 * index on symbol, unique: true
 * index on name, unique: true
 
@@ -46,9 +45,9 @@
 |---------------|-----------|--------------------------------|
 | id            | integer   | not null, primary key          |
 | number_shares | integer   | not null                       |
+| price         | float     | not null                       |
 | user_id       | integer   | not null, indexed, foreign key |
 | ticker_id     | integer   | not null, indexed, foreign key |
-| portfolio_id  | integer   | not null, indexed, foreign key |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
