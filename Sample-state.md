@@ -16,8 +16,6 @@
       1: {
         id: 1,
         symbol: "AAPL",
-        name: "Apple",
-        price: 220.85,
       },
       2: {
         id: 2,
