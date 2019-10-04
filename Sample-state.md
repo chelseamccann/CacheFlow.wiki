@@ -67,22 +67,6 @@
         portfolio_id: 11,
       },
     },
-    userPortfolio: {
-      11: {
-        id: 11,
-        buying_power: 1208.01,
-        total_value: 9702.54,
-        user_id: 5,
-        ticker_id: 3,
-      },
-      10: {
-        id: 10,
-        buying_power: 2800.10,
-        total_value: 3290.12,
-        user_id: 12,
-        ticker_id: 1,
-      },
-    },
   },
   ui: {
     loading: true/false
