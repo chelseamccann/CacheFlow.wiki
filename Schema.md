@@ -24,9 +24,7 @@
 | created_at  | datetime  | not null                  |
 | update_at   | datetime  | not null                  |
 
-(check that name can be pulled via API)
 * index on symbol, unique: true
-* index on name, unique: true
 
 ## watch lists
 | column name | data type | details                        |
