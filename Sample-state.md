@@ -22,14 +22,10 @@
       2: {
         id: 2,
         symbol: "RCL",
-        name: "Royal Carribean Cruises Ltd.",
-        price: 109.66,
       },
       3: {
         id: 3,
         symbol: "GOOG",
-        name: "Alphabet",
-        price: 1245.94,
       }
     },
     userWatchList: {
