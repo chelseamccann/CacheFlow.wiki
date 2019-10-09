@@ -39,17 +39,18 @@
 * ticker_id references tickers
 
 ## transactions
-| column name   | data type | details                        |
-|---------------|-----------|--------------------------------|
-| id            | integer   | not null, primary key          |
-| number_shares | integer   | not null                       |
-| price         | float     | not null                       |
-| user_id       | integer   | not null, indexed, foreign key |
-| ticker_id     | integer   | not null, indexed, foreign key |
-| created_at    | datetime  | not null                       |
-| updated_at    | datetime  | not null                       |
+| column name    | data type | details                        |
+|----------------|-----------|--------------------------------|
+| id             | integer   | not null, primary key          |
+| purchase_shares| integer   | not null                       |
+| purchase_price | float     | not null                       |
+| total_shares   | integer   | not null                       |
+| average_price  | float     | not null                       |
+| user_id        | integer   | not null, indexed, foreign key |
+| ticker_id      | integer   | not null, indexed, foreign key |
+| created_at     | datetime  | not null                       |
+| updated_at     | datetime  | not null                       |
 
 * user_id references users
 * ticker_id references tickers
-* portfolio_id references portfolios
-* index on [:user_id, :portfolio_id], unique: true
+* index on [:user_id], unique: true
