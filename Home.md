@@ -1,6 +1,6 @@
-Welcome to the robinhood_clone wiki!
+Welcome to the CacheFlow wiki!
 
-# Robinhood Clone Design Documents
+# CacheFlow Design Documents
 
 * [MVP List](https://github.com/chelseamccann/robinhood_clone/wiki/MVP-List)
 * [Schema](https://github.com/chelseamccann/robinhood_clone/wiki/schema)
